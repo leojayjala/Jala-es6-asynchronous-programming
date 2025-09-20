@@ -1,0 +1,16 @@
+<h1>Students, Courses, and Instructors</h1>
+<button id="load-then">Load with .then()</button>
+<button id="load-async">Load with async/await</button>
+
+<h2>Students</h2>
+<ul id="students"></ul>
+
+<h2>Courses</h2>
+<ul id="courses"></ul>
+
+<h2>Instructors</h2>
+<ul id="instructors"></ul>
+
+<div id="status" aria-live="polite"></div>
+
+
